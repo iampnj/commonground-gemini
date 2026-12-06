@@ -2,6 +2,10 @@
 
 A lightweight Gemini app that turns rough notes, voice recordings, photos, and document stacks into a structured action brief. For current traffic, weather, news, or local details, Gemini can use Google Search and the app shows returned citations separately.
 
+![CommonGround showing a structured sample action brief](screenshots/commonground-action-brief.jpg)
+
+This screenshot shows the working sample mode. Live current information requires a Gemini API key.
+
 ## Run locally
 
 Node.js is required. The easiest option is to double-click **Start CommonGround.bat**. It starts the local web server and opens the app. Keep the minimized server window open while you use the site.

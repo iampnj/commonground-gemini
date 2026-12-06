@@ -12,7 +12,7 @@ Or, from this folder, start the included local web server yourself:
 node server.js
 ```
 
-Then open [http://localhost:8000](http://localhost:8000).
+Then open [http://localhost:8010](http://localhost:8010).
 
 ## Deploy to Cloud Run
 

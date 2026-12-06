@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = __dirname;
-const port = Number(process.env.PORT || 8000);
+const port = Number(process.env.PORT || 8010);
 const host = process.env.NODE_ENV === 'production' ? '0.0.0.0' : '127.0.0.1';
 const mime = {
   '.html': 'text/html; charset=utf-8',
